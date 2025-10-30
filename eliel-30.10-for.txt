@@ -1,0 +1,51 @@
+#include <iostream>
+using namespace std;
+
+int conta = 690;
+
+void sacar(int saq) {
+    conta -= saq;
+    cout << "Saldo da conta: " << conta << endl;
+}
+
+void depositar(int dep) {
+    conta += dep;
+    cout << "Saldo da conta: " << conta << endl;
+}
+
+void saldo() {
+    cout << "Saldo da conta: " << conta << endl;
+}
+
+int main() {
+    int opcao = -1;
+
+    // Usando for para repetir o menu
+    for (; opcao != 0; ) {
+        cout << "\n------BEM VINDO ALUNOBANK---------\n";
+        cout << "Digite 1 para Sacar\n";
+        cout << "Digite 2 para Depositar\n";
+        cout << "Digite 3 para Ver Saldo\n";
+        cout << "Digite 0 para Sair\n";
+        cin >> opcao;
+
+        switch (opcao) {
+            case 1:
+                sacar(90);
+                break;
+            case 2:
+                depositar(60);
+                break;
+            case 3:
+                saldo();
+                break;
+            case 0:
+                cout << "Saindo...\n";
+                break;
+            default:
+                cout << "Selecione o número correto.\n";
+        }
+    }
+
+    return 0;
+}
